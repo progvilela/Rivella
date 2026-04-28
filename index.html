@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rivela | Soluções Digitais para Negócios Reais</title>
+    <meta name="description" content="A Rivela desenvolve softwares e sistemas sob medida para micro, pequenos e médios empreendedores. Transformamos problemas operacionais em eficiência digital.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header">
+        <nav class="container">
+            <div class="logo">
+                <img src="logo.png" alt="Rivela Logo" id="main-logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#solutions">Soluções</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar tema">
+                        <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="4.22" x2="19.78" y2="5.64"/></svg>
+                        <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    </button>
+                </li>
+                <li><a href="#contact" class="btn btn-primary-outline">Falar com a Rivela</a></li>
+            </ul>
+            <div class="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content animate-on-scroll">
+                    <span class="badge">Inovação Prática</span>
+                    <h1>Transformando problemas em <span>soluções digitais úteis.</span></h1>
+                    <p>Desenvolvemos softwares sob medida para resolver as dores reais do cotidiano da sua empresa. Simplicidade, rapidez e eficiência para o pequeno e médio empreendedor.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Falar com a Rivela</a>
+                        <a href="#services" class="btn btn-secondary">Conhecer soluções</a>
+                    </div>
+                </div>
+                <div class="hero-visual animate-on-scroll delay-1">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Desenvolvimento de Software Rivela" class="floating-img">
+                    <div class="glass-card decor-1">Agilidade</div>
+                    <div class="glass-card decor-2">Eficiência</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre a Empresa -->
+        <section id="about" class="section">
+            <div class="container about-grid">
+                <div class="about-image animate-on-scroll">
+                    <div class="image-stack">
+                        <div class="main-img-container">
+                            <div class="abstract-shape"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content animate-on-scroll">
+                    <h2 class="section-title">Quem é a Rivela</h2>
+                    <p class="lead">A tecnologia deve simplificar a sua rotina, não complicá-la.</p>
+                    <p>A Rivela nasceu com o propósito de aproximar a inovação digital da realidade dos pequenos e médios negócios. Entendemos que cada empresa tem seus próprios desafios operacionais e que soluções genéricas nem sempre resolvem o problema.</p>
+                    <div class="vision-purpose">
+                        <div class="item">
+                            <h3>Nossa Visão</h3>
+                            <p>Ser a parceira tecnológica que transforma gargalos em oportunidades de crescimento através de software inteligente.</p>
+                        </div>
+                        <div class="item">
+                            <h3>Nosso Propósito</h3>
+                            <p>Entregar ferramentas que economizam tempo e organizam processos, permitindo que você foque no que realmente importa: o seu negócio.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Serviços (O que a Rivela faz) -->
+        <section id="services" class="section bg-light">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <h2 class="section-title centered">O que a Rivela faz</h2>
+                    <p class="section-subtitle centered">Soluções diretas para necessidades específicas.</p>
+                </div>
+                <div class="services-grid bento-grid">
+                    <div class="service-card animate-on-scroll bento-large">
+                        <div class="icon-container">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <h3>Sistemas Personalizados</h3>
+                        <p>Softwares desenvolvidos do zero para atender exatamente ao fluxo de trabalho da sua empresa. Escalabilidade e segurança desde o primeiro dia.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll delay-1">
+                        <div class="icon-container">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                        </div>
+                        <h3>Automação</h3>
+                        <p>Elimine tarefas repetitivas com sistemas inteligentes que trabalham por você.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll delay-2">
+                        <div class="icon-container">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        </div>
+                        <h3>Gestão</h3>
+                        <p>Controle financeiro e operacional simplificado em um só lugar.</p>
+                    </div>
+                    <div class="service-card animate-on-scroll delay-3 bento-wide">
+                        <div class="icon-container">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+                        </div>
+                        <div class="bento-content">
+                            <h3>Organização Operacional</h3>
+                            <p>Ferramentas sob medida para organizar o dia a dia e aumentar a produtividade do seu time, reduzindo gargalos e otimizando o fluxo de informações entre departamentos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sistemas / Soluções -->
+        <section id="solutions" class="section">
+            <div class="container solutions-grid">
+                <div class="solutions-content animate-on-scroll">
+                    <h2 class="section-title">Sistemas que geram resultados</h2>
+                    <p>Nossos sistemas são projetados para serem rápidos de implantar e fáceis de usar. Focamos no que realmente traz retorno para o empreendedor.</p>
+                    <ul class="benefit-list">
+                        <li>
+                            <strong>Controle total:</strong> Dados claros para tomadas de decisão seguras.
+                        </li>
+                        <li>
+                            <strong>Agilidade:</strong> Redução drástica no tempo de execução de tarefas.
+                        </li>
+                        <li>
+                            <strong>Atendimento:</strong> Melhore a experiência do seu cliente com processos fluidos.
+                        </li>
+                        <li>
+                            <strong>Produtividade:</strong> Sua equipe focada no que é estratégico, não no operacional.
+                        </li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Quero um sistema assim</a>
+                </div>
+                <div class="solutions-mockup animate-on-scroll">
+                    <div class="mockup-container">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Interface do Sistema Rivela" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Softwares Desenvolvidos (Portfólio) -->
+        <section id="portfolio" class="section bg-dark text-white">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <h2 class="section-title centered">Vitrine de Soluções</h2>
+                    <p class="section-subtitle centered">Exemplos de softwares que já estão transformando negócios.</p>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-card animate-on-scroll">
+                        <div class="portfolio-info">
+                            <span class="category">Gestão</span>
+                            <h3>Rivela Flow</h3>
+                            <p>Sistema de gerenciamento de ordens de serviço para oficinas e assistências técnicas.</p>
+                            <a href="#" class="link-more">Saiba mais →</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card animate-on-scroll delay-1">
+                        <div class="portfolio-info">
+                            <span class="category">Vendas</span>
+                            <h3>Rivela Sales</h3>
+                            <p>PDV simplificado para pequenos varejos com controle de estoque integrado em tempo real.</p>
+                            <a href="#" class="link-more">Saiba mais →</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-card animate-on-scroll delay-2">
+                        <div class="portfolio-info">
+                            <span class="category">Automação</span>
+                            <h3>Rivela Auto-Msg</h3>
+                            <p>Automação de notificações de cobrança e lembretes de agendamento via WhatsApp.</p>
+                            <a href="#" class="link-more">Saiba mais →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Depoimentos -->
+        <section id="testimonials" class="section">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <h2 class="section-title centered">O que dizem nossos clientes</h2>
+                    <p class="section-subtitle centered">Resultados reais de quem confiou na Rivela.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card animate-on-scroll">
+                        <p class="quote">"O sistema da Rivela reduziu meu tempo de fechamento de caixa em 40%. É simples e vai direto ao ponto."</p>
+                        <div class="client-info">
+                            <strong>Ricardo Silva</strong>
+                            <span>Dono de Pet Shop</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card animate-on-scroll delay-1">
+                        <p class="quote">"Finalmente um software que não parece que foi feito para engenheiros da NASA. Meus funcionários aprenderam em 10 minutos."</p>
+                        <div class="client-info">
+                            <strong>Ana Paula</strong>
+                            <span>Gerente de Restaurante</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card animate-on-scroll delay-2">
+                        <p class="quote">"O atendimento da Rivela é o diferencial. Eles entenderam meu problema e entregaram a solução em tempo recorde."</p>
+                        <div class="client-info">
+                            <strong>Marcos Oliveira</strong>
+                            <span>Empresário de Logística</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Diferenciais -->
+        <section class="section bg-light">
+            <div class="container">
+                <div class="section-header animate-on-scroll">
+                    <h2 class="section-title centered">Por que escolher a Rivela?</h2>
+                </div>
+                <div class="features-row">
+                    <div class="feature-item animate-on-scroll">
+                        <div class="dot"></div>
+                        <h4>Rapidez na solução</h4>
+                    </div>
+                    <div class="feature-item animate-on-scroll delay-1">
+                        <div class="dot"></div>
+                        <h4>Foco em problemas reais</h4>
+                    </div>
+                    <div class="feature-item animate-on-scroll delay-2">
+                        <div class="dot"></div>
+                        <h4>Atendimento próximo</h4>
+                    </div>
+                    <div class="feature-item animate-on-scroll delay-3">
+                        <div class="dot"></div>
+                        <h4>Interface intuitiva</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Formulário de Contato -->
+        <section id="contact" class="section">
+            <div class="container contact-grid">
+                <div class="contact-text animate-on-scroll">
+                    <h2 class="section-title">Vamos conversar?</h2>
+                    <p>Fale com um especialista e descubra como a Rivela pode simplificar a operação da sua empresa.</p>
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <span>(11) 99999-9999</span>
+                        </div>
+                        <div class="info-item">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <span>contato@rivela.com.br</span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/5511999999999" class="btn btn-whatsapp">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                        Falar no WhatsApp
+                    </a>
+                </div>
+                <div class="contact-form animate-on-scroll delay-1">
+                    <form id="rivela-form">
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" name="name" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">WhatsApp</label>
+                                <input type="tel" id="phone" name="phone" placeholder="(00) 00000-0000">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="need">O que você precisa?</label>
+                            <select id="need" name="need">
+                                <option value="sistema">Sistema sob medida</option>
+                                <option value="automacao">Automação de processos</option>
+                                <option value="gestao">Software de gestão</option>
+                                <option value="outro">Outra necessidade</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Sua Mensagem</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Conte um pouco sobre o seu desafio..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Solicitar contato</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="logo.png" alt="Rivela Logo" class="footer-logo">
+                    <p>Transformando problemas comuns em soluções digitais simples e úteis.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegação</h4>
+                    <ul>
+                        <li><a href="#hero">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                        <li><a href="#portfolio">Portfólio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <p>Rua da Inovação, 123<br>São Paulo, SP</p>
+                    <p>contato@rivela.com.br</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Siga-nos</h4>
+                    <div class="social-icons">
+                        <a href="#">LinkedIn</a>
+                        <a href="#">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rivela Software. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner hidden">
+        <div class="container cookie-content">
+            <p>Utilizamos cookies para melhorar sua experiência em nosso site, de acordo com a LGPD.</p>
+            <button id="accept-cookies" class="btn btn-secondary btn-sm">Aceitar</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

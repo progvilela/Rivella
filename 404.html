@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 | Página não encontrada - Rivela</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .error-section {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        .error-code {
+            font-size: 8rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+            line-height: 1;
+        }
+    </style>
+</head>
+<body>
+    <script>
+        // Apply theme immediately to prevent flash
+        const currentTheme = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (currentTheme === 'dark') {
+            document.documentElement.setAttribute('data-theme', 'dark');
+        }
+    </script>
+
+    <main class="error-section">
+        <div class="container">
+            <h1 class="error-code">404</h1>
+            <h2 class="section-title">Opa! Página não encontrada.</h2>
+            <p class="lead" style="margin-bottom: 2rem;">Parece que o link que você tentou acessar não existe ou foi movido.</p>
+            <a href="index.html" class="btn btn-primary">Voltar para o Início</a>
+        </div>
+    </main>
+</body>
+</html>
